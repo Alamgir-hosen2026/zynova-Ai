@@ -142,7 +142,7 @@
     <li><a href="#documents">Documents, photos and OCR</a></li>
     <li><a href="#memory">Memory and Knowledge Brain</a></li>
     <li><a href="#permissions">Permissions</a></li>
-    <li><a href="#billing">Cost and Online AI daily limit</a></li>
+    <li><a href="#billing">Free daily use, subscription and payments</a></li>
     <li><a href="#third">Third-party services</a></li>
     <li><a href="#storage">Storage, security and backups</a></li>
     <li><a href="#control">Your choices and rights</a></li>
@@ -165,7 +165,7 @@
   <h2>2. How the app works</h2>
 
   <h3>2.1 Start-up and the welcome page</h3>
-  <p>When you open ZYNOVA AI you see a short splash screen. The first time you use the app, a welcome page explains how the app works: it is made mainly for Offline AI, you download one offline model file, Online AI gives a limited number of answers every day, and Offline AI is unlimited. The welcome page also has a button to download the model that suits your phone. You can skip the download and do it later in the Model Center. The app is free to use and has no account, sign-up or subscription.</p>
+  <p>When you open ZYNOVA AI you see a short splash screen. The first time you use the app, a welcome page explains how the app works: it is made mainly for Offline AI, you download one offline model file, Online AI gives a limited number of answers every day, and Offline AI is unlimited. The welcome page also has a button to download the model that suits your phone. You can skip the download and do it later in the Model Center. The app opens directly after the splash screen. There is no account, sign-up or login. You can try the app for free every day (see section 11), and a subscription removes the daily limit.</p>
 
   <h3>2.2 The Main screen</h3>
   <p>The Main screen is a home for all modules: Smart Chat, Voice Studio, Document Studio, AI Tools, Personality Studio, Knowledge Brain, Memory, Model Center, Device AI Lab, Language Hub, Chat History, Privacy Center and Settings.</p>
@@ -327,7 +327,7 @@
   <h3>Web research and sources</h3>
   <p>When Current Information mode is on, Gemini may use Google Search. The answer can then show the sources that were used and Google's required search suggestions. Opening a source or a suggestion opens it in your browser, where that website's own privacy rules apply.</p>
   <h3>Fallback to Offline AI</h3>
-  <p>If Online AI fails (no internet or a server problem), or when your 5 Online answers for the day are used, the app answers with Offline AI instead, if the offline model is installed.</p>
+  <p>If Online AI fails (no internet or a server problem), or when your 5 Online answers for the day are used (the daily Online limit is the same for everyone), the app answers with Offline AI instead, if the offline model is installed.</p>
 </section>
 
 <section class="card" id="offline">
@@ -384,7 +384,7 @@
   <div class="table-wrap">
   <table>
     <tr><th>Permission</th><th>Why the app needs it</th></tr>
-    <tr><td>Internet</td><td>Online AI, the one-time model download, and opening web links.</td></tr>
+    <tr><td>Internet</td><td>Online AI, the one-time model download, checking your subscription with Google Play, and opening web links.</td></tr>
     <tr><td>Network state</td><td>To know whether you are online or on Wi-Fi before downloading the model or calling Online AI.</td></tr>
     <tr><td>Notifications (Android 13+)</td><td>To show the progress of the model download.</td></tr>
     <tr><td>Foreground service (data sync)</td><td>To keep the large model download running reliably while you use other apps.</td></tr>
@@ -395,9 +395,14 @@
 </section>
 
 <section class="card" id="billing">
-  <h2>11. Cost and Online AI daily limit</h2>
-  <p>ZYNOVA AI is free to use. There is no subscription, no purchase inside the app and no payment information is collected. The app does not show advertising.</p>
-  <p>Offline AI has no usage limit. Online AI is limited to 5 answers (tokens) per day. The count and the date are stored only on your phone in the app's settings. Clearing the app's data or uninstalling the app resets the count. We do not receive this count.</p>
+  <h2>11. Free daily use, subscription and payments</h2>
+  <h3>Free daily use</h3>
+  <p>Every day you can do <strong>5 free actions</strong> in any mode, Online or Offline. One chat message, one tool run, one document task or one voice question is one action. After 5 actions the Subscribe page opens. The 5 free actions return the next day. Online AI has its own daily limit of 5 answers, which is counted inside the same 5 actions.</p>
+  <p>The number of actions and the date are counted and stored only on your phone. We do not receive them. Clearing the app's data or uninstalling the app resets the count.</p>
+  <h3>Subscription</h3>
+  <p>A subscription removes the daily limit. It is sold as a monthly subscription (price shown on the Subscribe page in your local currency) through <strong>Google Play</strong>. Payment is handled completely by Google Play. We never see or store your card, bank or other payment details.</p>
+  <p>To check your subscription, the app asks Google Play whether your Google account has an active subscription. The app saves only the result ("active" or "not active") and the time of the check on your phone, so that it can keep working for a few days without internet. You can cancel or manage your subscription at any time in the Google Play Store app (Profile → Payments and subscriptions → Subscriptions). Refunds are handled by Google Play according to its policies.</p>
+  <p>The app does not show advertising.</p>
 </section>
 
 <section class="card" id="third">
@@ -405,6 +410,7 @@
   <div class="table-wrap">
   <table>
     <tr><th>Service</th><th>Used for</th><th>Their policy</th></tr>
+    <tr><td>Google Play Billing</td><td>Subscription purchase and status check</td><td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></td></tr>
     <tr><td>Google Gemini API / Google Search</td><td>Online AI answers and web research (only with your permission)</td><td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></td></tr>
     <tr><td>Google AI Edge – LiteRT-LM and Gemma</td><td>Running the offline model on your phone</td><td>Runs locally; no data is sent</td></tr>
     <tr><td>Google ML Kit (text recognition)</td><td>On-device OCR</td><td><a href="https://developers.google.com/ml-kit/terms" target="_blank" rel="noopener">developers.google.com/ml-kit/terms</a></td></tr>
@@ -484,7 +490,7 @@
   </p>
   <div class="note">We aim to reply within a reasonable time.</div>
 </section>
- 
+
 </main>
 
 <footer>
